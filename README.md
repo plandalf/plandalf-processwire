@@ -45,6 +45,10 @@ The setup guide with screenshots is at [plandalf.com/docs/websites/processwire](
 
 After changing template settings or uninstalling, clear cached HTML. Remove editor tags to avoid displaying them as text. Keep the template guard above. Uninstall in Modules → Site before deleting the folder.
 
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
+
 ## Development
 
 Run `php tests/run.php` from the source checkout. The tests require only PHP.
